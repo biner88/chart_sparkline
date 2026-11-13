@@ -471,7 +471,7 @@ class _SparklinePainter extends CustomPainter {
 
   List<TextPainter> gridLineTextPainters = [];
 
-  update() {
+  void update() {
     if (gridLinesEnable) {
       double gridLineValue;
       for (int i = 0; i < gridLineAmount; i++) {

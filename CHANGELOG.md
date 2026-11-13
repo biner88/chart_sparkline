@@ -1,3 +1,8 @@
+## [1.1.3] - 2026-11-13
+
+* Update development dependencies and resolve a static analysis lint.
+* Add Cupertino icon fonts to the example and a sparkline widget smoke test.
+
 ## [1.1.2]- 2025-10-17
 
 * Stable operation for more than one year. 🚬

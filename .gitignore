@@ -15,3 +15,4 @@ ios/Runner/GeneratedPluginRegistrant.*
 /example/build
 /example/pubspec.lock
 test1
+build/
